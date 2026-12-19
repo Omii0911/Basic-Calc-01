@@ -1,0 +1,14 @@
+name: Run Calculator
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ "main" ]
+
+jobs:
+  calculate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run calculation
+        run: python3 calculator.py 12 + 8
